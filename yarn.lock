@@ -6460,10 +6460,10 @@ raw-body@^3.0.2:
     iconv-lite "~0.7.0"
     unpipe "~1.0.0"
 
-re-resizable@^6.11.2:
-  version "6.11.2"
-  resolved "https://registry.yarnpkg.com/re-resizable/-/re-resizable-6.11.2.tgz#2e8f7119ca3881d5b5aea0ffa014a80e5c1252b3"
-  integrity sha512-2xI2P3OHs5qw7K0Ud1aLILK6MQxW50TcO+DetD9eIV58j84TqYeHoZcL9H4GXFXXIh7afhH8mv5iUCXII7OW7A==
+re-resizable@^6.11.3:
+  version "6.11.3"
+  resolved "https://registry.yarnpkg.com/re-resizable/-/re-resizable-6.11.3.tgz#65f0537ca8fc718b2dd89aff10ce2e06d555af6d"
+  integrity sha512-d+qk4HArT379/lWe7jll6szNISobvEDlQ+ktQAFoZuaQaequDSyDY8LPZ/OS4/rAk0Mki19zBAUlObeo8vJJXQ==
 
 react-ace@^10.1.0:
   version "10.1.0"
